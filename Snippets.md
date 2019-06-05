@@ -186,7 +186,7 @@ Translates into
 
     for (int i = 0; i < ArraySize(array); ++i)
     {
-       data_type}item = array[i];
+       data_type item = array[i];
     }
 
 ## Data
