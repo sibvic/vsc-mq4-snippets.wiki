@@ -108,6 +108,34 @@ Translates into
     ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
     ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
 
+### createLabelObj
+
+Creates OBJ_LABEL
+
+Translates into
+
+    ResetLastError();
+    string id = IndicatorObjPrefix + "idValue";
+    if (!ObjectCreate(chartId, id, OBJ_LABEL, sub_window, 0, 0))
+    {
+       Print(__FUNCTION__, ". Error:  GetLastError());
+       return ;
+    }
+    ObjectSetInteger(chartId, id, OBJPROP_XDISTANCE, x);
+    ObjectSetInteger(chartId, id, OBJPROP_YDISTANCE, y);
+    ObjectSetInteger(chartId, id, OBJPROP_CORNER, corner);
+    ObjectSetString(chartId, id, OBJPROP_TEXT, text);
+    ObjectSetString(chartId, id, OBJPROP_FONT, font);
+    ObjectSetInteger(chartId, id, OBJPROP_FONTSIZE, font_size);
+    ObjectSetInteger(chartId, id, OBJPROP_COLOR, clr);
+    ObjectSetInteger(chartId, id, OBJPROP_ANCHOR, anchor);
+    ObjectSetDouble(chartId, id, OBJPROP_ANGLE, angle);
+    ObjectSetInteger(chartId, id, OBJPROP_BACK, back);
+    ObjectSetInteger(chartId, id, OBJPROP_SELECTABLE, selection);
+    ObjectSetInteger(chartId, id, OBJPROP_SELECTED, selection);
+    ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
+    ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
+
 ### createHLineObj
 
 Creates OBJ_HLINE
