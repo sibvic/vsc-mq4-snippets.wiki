@@ -1,5 +1,13 @@
 ## Indicators
 
+### sar
+
+Get Parabolic SAR value
+
+Translates into
+
+    double sarValue = iSAR(_Symbol, _Period, step, max, pos);
+
 ### ichimoku
 
 Translates into
