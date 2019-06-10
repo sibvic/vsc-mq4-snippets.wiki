@@ -217,6 +217,27 @@ Translates into
        data_type item = array[i];
     }
 
+### deleteArray
+
+Deletes array of objects
+
+Translates into
+
+    for (int i = 0; i < ArraySize(array); ++i)
+    {
+       delete array[i];
+    }
+    ArrayResize(array, 0);
+
+### resizeArray
+
+Resizes array
+
+Translates into
+
+    int size = ArraySize(array);
+    ArrayResize(array, size + n);
+
 ## Data
 
 ### iLowest
