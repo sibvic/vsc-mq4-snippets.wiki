@@ -6,7 +6,7 @@ Get RSI value
 
 Translates into
 
-    double rsiValue = iRSI(_Symbol, _Period, rsi_period, (MODE_OPEN,MODE_LOW,MODE_HIGH,MODE_CLOSE,MODE_VOLUME,MODE_TIME), pos);
+    double rsiValue = iRSI(_Symbol, _Period, rsi_period, (PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED), pos);
 
 ### sar
 
