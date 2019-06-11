@@ -1,5 +1,13 @@
 ## Indicators
 
+### rsi
+
+Get RSI value
+
+Translates into
+
+    double rsiValue = iRSI(_Symbol, _Period, rsi_period, (MODE_OPEN,MODE_LOW,MODE_HIGH,MODE_CLOSE,MODE_VOLUME,MODE_TIME), pos);
+
 ### sar
 
 Get Parabolic SAR value
