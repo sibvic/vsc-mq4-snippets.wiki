@@ -1,6 +1,6 @@
 # Input parameters
 
-## cornerParam
+## inputCorner
 
 Input parameter for a corner (ENUM_BASE_CORNER).
 
@@ -8,7 +8,7 @@ Translates into
 
     input ENUM_BASE_CORNER name = (CORNER_LEFT_UPPER,CORNER_LEFT_LOWER,CORNER_RIGHT_LOWER,CORNER_RIGHT_UPPER); // Corner
 
-## averagesTypeParam
+## inputAveragesType
 
 Creates an input with averages methods
 
