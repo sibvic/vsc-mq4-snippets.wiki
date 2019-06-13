@@ -259,9 +259,20 @@ Translates into
 
 ### iHighestHigh
 
-Finds highest high value
+Finds highest high value.
 
 Translates into 
 
     int highestIndex = iHighest(_Symbol, _Period, MODE_HIGH, count, start);
     double highest = iHigh(_Symbol, _Period, highestIndex);
+
+### pipSize
+
+Gets pip size.
+
+Translates into
+
+    double point = MarketInfo(_Symbol, MODE_POINT);
+    int digits = (int)MarketInfo(_Symbol, MODE_DIGITS);
+    int mult = digits == 3 || digits == 5 ? 10 : 1;
+    double pipSize = point * mult;
