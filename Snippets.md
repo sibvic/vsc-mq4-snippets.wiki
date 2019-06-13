@@ -35,7 +35,7 @@ Translates into
        return INIT_FAILED;
     }
 
-### TODO: stochastic, averages, averagesOnArray, wpr, createArrowStream, createStream, createInternalStream, averagesTypeParam
+### TODO: stochastic, averages, averagesOnArray, wpr, createArrowStream, createStream, createInternalStream
 
 ## Streams
 
@@ -71,31 +71,7 @@ Translates into
 
 ## Input parameters
 
-### averagesTypeParam
-
-Creates an input with averages methods
-
-Translates into
-
-    input ENUM_MA_METHOD name = (MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA); // Smoothing method
-
-### inputLineStyle
-
-Create line style input
-
-Translates into
-
-    input ENUM_LINE_STYLE paramName = (STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT); // Line style
-
-### inputLineStyling
-
-Creates line color, width and style inputs
-
-Translates into
-
-    input color paramName_color = Red; // Line color
-    input int paramName_width = 1; // Line style
-    input ENUM_LINE_STYLE paramName_style = (STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT); // Line style"
+[All input parameters snippets](https://github.com/sibvic/vsc-mq4-snippets/wiki/Input-paramters)
 
 ## Objects
 
