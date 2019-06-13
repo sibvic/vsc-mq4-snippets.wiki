@@ -1,8 +1,16 @@
 ## Indicators
 
+### atr
+
+Get ATR value.
+
+Translates into
+
+    double atrValue = iATR(_Symbol, _Period, atr_period, pos);
+
 ### rsi
 
-Get RSI value
+Get RSI value.
 
 Translates into
 
