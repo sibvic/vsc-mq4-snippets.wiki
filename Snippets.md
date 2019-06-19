@@ -1,5 +1,21 @@
 ## Indicators
 
+### cci
+
+Get CCI value.
+
+Translates into
+
+    double cciValue = iCCI(_Symbol, _Period, cci_period, (PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED), pos);
+
+### adx
+
+Get ADX value.
+
+Translates info
+
+    double adxValue = iADX(_Symbol, _Period, adx_period, (PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED), (MODE_MAIN,MODE_PLUSDI,MODE_MINUSDI), pos);
+
 ### atr
 
 Get ATR value.
