@@ -1,4 +1,14 @@
+# Snippets
+
 ## Indicators
+
+### bands
+
+Gets BB value.
+
+Translates into
+
+    double bbValue = iBands(_Symbol, _Period, period, deviation, bands_shift, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, |MODE_MAIN,MODE_UPPER,MODE_LOWER|, pos);
 
 ### cci
 
