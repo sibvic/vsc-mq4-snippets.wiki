@@ -6,7 +6,7 @@ Input parameter for a price type (ENUM_APPLIED_PRICE)
 
 Translates into
 
-    input ENUM_APPLIED_PRICE name = |MODE_OPEN,MODE_LOW,MODE_HIGH,MODE_CLOSE,MODE_VOLUME,MODE_TIME|; // Price type
+    input ENUM_APPLIED_PRICE name = |PRICE_OPEN,PRICE_LOW,PRICE_HIGH,PRICE_CLOSE,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|; // Price type
 
 ## inputCorner
 
