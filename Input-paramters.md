@@ -1,5 +1,13 @@
 # Input parameters
 
+## inputPriceType
+
+Input parameter for a price type (ENUM_APPLIED_PRICE)
+
+Translates into
+
+    input ENUM_APPLIED_PRICE name = |MODE_OPEN,MODE_LOW,MODE_HIGH,MODE_CLOSE,MODE_VOLUME,MODE_TIME|; // Price type
+
 ## inputCorner
 
 Input parameter for a corner (ENUM_BASE_CORNER).
