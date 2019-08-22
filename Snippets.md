@@ -241,3 +241,11 @@ Translates into
     int digits = (int)MarketInfo(_Symbol, MODE_DIGITS);
     int mult = digits == 3 || digits == 5 ? 10 : 1;
     double pipSize = point * mult;
+
+## enumLineStyle
+
+Lookup ENUM_LINE_STYLE value
+
+Translates into
+
+    |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|
