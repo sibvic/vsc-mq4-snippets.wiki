@@ -83,7 +83,7 @@ Translates into
        ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
        ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
     }
-    ObjectSetInteger(chartId, id, OBJPROP_PRICE, price);
+    ObjectSetDouble(chartId, id, OBJPROP_PRICE, price);
 
 ## createTrendObj
 
@@ -110,8 +110,8 @@ Translates into
        ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
        ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
     }
-    ObjectSetInteger(chartId, id, OBJPROP_PRICE1, price1);
-    ObjectSetInteger(chartId, id, OBJPROP_PRICE2, price2);
+    ObjectSetDouble(chartId, id, OBJPROP_PRICE1, price1);
+    ObjectSetDouble(chartId, id, OBJPROP_PRICE2, price2);
     
 
 ## createRectangleObj
