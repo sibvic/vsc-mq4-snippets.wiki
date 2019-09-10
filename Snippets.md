@@ -1,6 +1,6 @@
 # Snippets
 
-## TODO: stochastic, averages, averagesOnArray, wpr, createArrowStream, createStream, createInternalStream
+## TODO: stochastic, averages, averagesOnArray, wpr
 
 ## Streams
 
@@ -15,13 +15,13 @@ Translates into
     SetIndexLabel(index, "Name");
     SetIndexArrow(index, arrowCode);
 
-### createStream
+### createStreamMT4
 
 Create a stream
 
 Translates into
 
-    SetIndexStyle(index, (DRAW_LINE,DRAW_SECTION,DRAW_HISTOGRAM,DRAW_ARROW,DRAW_ZIGZAG,DRAW_NONE));
+    SetIndexStyle(index, (DRAW_LINE,DRAW_SECTION,DRAW_HISTOGRAM,DRAW_ARROW,DRAW_ZIGZAG,DRAW_NONE), |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|, width, clr);
     SetIndexBuffer(index, varName);
     SetIndexLabel(index, "Name");
 
