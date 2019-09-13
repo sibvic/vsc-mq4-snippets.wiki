@@ -109,7 +109,7 @@ Translates into
        ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
        ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
     }
-    ObjectSetDouble(chartId, id, OBJPROP_TIME, time);
+    ObjectSetInteger(chartId, id, OBJPROP_TIME, time);
 
 ## createTrendObj
 
