@@ -26,6 +26,8 @@ Translates into
        ObjectSetInteger(chartId, id, OBJPROP_HIDDEN, hidden);
        ObjectSetInteger(chartId, id, OBJPROP_ZORDER, z_order);
     }
+    ObjectSetInteger(chartId, id, OBJPROP_TIME, time);
+    ObjectSetDouble(chartId, id, OBJPROP_PRICE1, price);
     ObjectSetString(chartId, id, OBJPROP_TEXT, text);
   
 ## createLabelObj
