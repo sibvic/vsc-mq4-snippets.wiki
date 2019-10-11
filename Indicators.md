@@ -74,3 +74,11 @@ Translates into
        Alert("Please, install the 'indicator' indicator");
        return INIT_FAILED;
     }
+
+## rviMT4
+
+RVI indicator.
+
+Translates info
+
+    double rviValue = iRVI(_Symbol, _Period, period, |MODE_MAIN,MODE_SIGNAL|, pos);
