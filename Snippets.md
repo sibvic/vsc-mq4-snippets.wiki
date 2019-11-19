@@ -1,6 +1,14 @@
 # Snippets
 
-## TODO: stochastic, averages, averagesOnArray, wpr
+## OnTimerMT4
+
+OnTimer function
+
+Translates into
+
+    void OnTimerMT4()
+    {
+    }
 
 ## Streams
 
