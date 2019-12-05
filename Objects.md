@@ -169,5 +169,5 @@ Translates into
     }
     ObjectSetDouble(chartId, id, OBJPROP_PRICE1, price1);
     ObjectSetDouble(chartId, id, OBJPROP_PRICE2, price2);
-    ObjectSetDouble(chartId, id, OBJPROP_TIME1, time1);
-    ObjectSetDouble(chartId, id, OBJPROP_TIME2, time2);
+    ObjectSetInteger(chartId, id, OBJPROP_TIME1, time1);
+    ObjectSetInteger(chartId, id, OBJPROP_TIME2, time2);
