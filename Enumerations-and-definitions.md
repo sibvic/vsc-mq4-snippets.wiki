@@ -17,3 +17,11 @@ Insert definition of PI
 Translates into
 
     #define Pi 3.14159265358979323846
+
+## enumAveragesMT4
+
+Enum average types
+
+Translates into
+    
+    |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|
