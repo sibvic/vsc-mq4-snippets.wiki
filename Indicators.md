@@ -92,5 +92,7 @@ Translates into
     double alligatorValue = iAlligator(_Symbol, _Period,
         jaw_period, jaw_shift),
         teeth_period}, teeth_shift,
-        lips_period}, lips_shift, ma_method, applied_price,
+        lips_period}, lips_shift, 
+        |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|, 
+        |PRICE_OPEN,PRICE_LOW,PRICE_HIGH,PRICE_CLOSE,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|,
         |MODE_GATORJAW,MODE_GATORTEETH,MODE_GATORLIPS|, pos);
