@@ -79,6 +79,18 @@ Translates into
 
 RVI indicator.
 
-Translates info
+Translates into
 
     double rviValue = iRVI(_Symbol, _Period, period, |MODE_MAIN,MODE_SIGNAL|, pos);
+
+## alligatorMT4
+
+Alligator info
+
+Translates into
+
+    double alligatorValue = iAlligator(_Symbol, _Period,
+        jaw_period, jaw_shift),
+        teeth_period}, teeth_shift,
+        lips_period}, lips_shift, ma_method, applied_price,
+        |MODE_GATORJAW,MODE_GATORTEETH,MODE_GATORLIPS|, pos);
