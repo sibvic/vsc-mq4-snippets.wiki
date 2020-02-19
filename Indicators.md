@@ -85,7 +85,7 @@ Translates into
 
 ## alligatorMT4
 
-Alligator info
+Alligator indicator
 
 Translates into
 
@@ -96,3 +96,11 @@ Translates into
         |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|, 
         |PRICE_OPEN,PRICE_LOW,PRICE_HIGH,PRICE_CLOSE,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|,
         |MODE_GATORJAW,MODE_GATORTEETH,MODE_GATORLIPS|, pos);
+
+## momentumMT4
+
+Momentum indicator
+
+Translates into
+
+    double memontumValue = iRSI(_Symbol, _Period, memontum_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, pos);
