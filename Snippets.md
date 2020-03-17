@@ -134,3 +134,20 @@ Lookup ENUM_LINE_STYLE value
 Translates into
 
     |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|
+
+## indicatorStartMT4
+
+"start" function for the indicator.
+
+Translates into
+
+    int start()
+    {
+       int counted_bars = IndicatorCounted();
+       int minBars = ${1:1};
+       int limit = MathMin(Bars - 1 - minBars, Bars - counted_bars - 1);
+       for (int i = limit; i >= 0; i--)
+       {
+       }
+       return 0;
+    }
