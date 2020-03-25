@@ -151,3 +151,23 @@ Translates into
        }
        return 0;
     }
+
+## OnCalculateMT4
+
+OnCalculate function
+
+Translates into
+
+    int OnCalculate(const int rates_total,
+                    const int prev_calculated,
+                    const datetime& time[],
+                    const double& open[],
+                    const double& high[],
+                    const double& low[],
+                    const double& close[],
+                    const long& tick_volume[],
+                    const long& volume[],
+                    const int& spread[])
+    {
+       return 0;
+    }
