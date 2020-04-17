@@ -8,13 +8,25 @@ Translates into
 
     double value = iCustom(_Symbol, _Period, "name", params, mode, pos);
 
-## bands
+## bandsMT4
 
 Gets BB value.
 
 Translates into
 
-    double bbValue = iBands(_Symbol, _Period, period, deviation, bands_shift, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, |MODE_MAIN,MODE_UPPER,MODE_LOWER|, pos);
+    double bbValue = iBands(_Symbol, _Period, bb_period, bb_deviation, bb_shift, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, |MODE_MAIN,MODE_UPPER,MODE_LOWER,bb_price|, pos);
+
+## bandsParamsMT4
+
+Parameters for the BB
+
+Translates into
+
+    input int exit_with_bands = true; // Exit with bands
+    input int bb_period = 20; // BB length
+    input double bb_deviation = 2; // BB deviation
+    input int bb_shift = 0; // BB shift
+    input ENUM_APPLIED_PRICE bb_price = PRICE_CLOSE; // BB Price type
 
 ## cci
 
