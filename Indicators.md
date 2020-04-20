@@ -68,11 +68,21 @@ Translates into
 
     double sarValue = iSAR(_Symbol, _Period, step, max, pos);
 
-## ichimoku
+## ichimokuMT4
 
 Translates into
 
     double ichValue = iIchimoku(_Symbol, _Period, tenkan_sen, kijun_sen, senkoi_span_b, (MODE_TENKANSEN,MODE_KIJUNSEN,MODE_SENKOUSPANA,MODE_SENKOUSPANB,MODE_CHIKOUSPAN), pos);
+
+## ichimokuParamsMT4
+
+Parameters for the iIchimoku
+
+Translates into
+
+    input int tenkan_sen = 9; // Tenkan sen
+    input int kijun_sen = 26; // Kijun sen
+    input int senkoi_span_b = 52; // Senkoi span b
 
 ## checkCustomIndicator
 
