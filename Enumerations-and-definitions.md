@@ -37,3 +37,15 @@ Translates into
 Translates into
     
     #property strict
+
+## propStreamMT4
+
+Properties for the stream
+
+Translates into
+
+    #property indicator_label1  "Name"
+    #property indicator_type1   |DRAW_LINE,DRAW_SECTION,DRAW_HISTOGRAM,DRAW_ARROW,DRAW_ZIGZAG,DRAW_NONE|
+    #property indicator_color1  DarkOrange
+    #property indicator_style1  |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|
+    #property indicator_width1  2
