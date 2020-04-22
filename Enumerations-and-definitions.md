@@ -31,3 +31,7 @@ Enum average types
 Translates into
     
     |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|
+
+## propStrictMT4
+
+#property strict
