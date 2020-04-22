@@ -34,4 +34,6 @@ Translates into
 
 ## propStrictMT4
 
-#property strict
+Translates into
+    
+    #property strict
