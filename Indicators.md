@@ -126,3 +126,21 @@ Momentum indicator
 Translates into
 
     double memontumValue = iRSI(_Symbol, _Period, memontum_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, pos);
+
+## macdMT4
+
+iMACD
+
+Translates into
+
+    double macdValue = iMACD(_Symbol, _Period, fast_ema_period, slow_ema_period, signal_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, |MODE_MAIN,MODE_SIGNAL|, pos);
+
+## macdParamsMT4
+
+Parameters for iMACD
+
+Translates into
+
+    input int fast_ema_period = 12; // Fast EMA Period
+    input int slow_ema_period = 26; // Slow EMA Period
+    input int signal_period = 9; // Signal Period
