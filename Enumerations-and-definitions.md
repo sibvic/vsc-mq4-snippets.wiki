@@ -49,3 +49,12 @@ Translates into
     #property indicator_color1  DarkOrange
     #property indicator_style1  |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|
     #property indicator_width1  2
+
+## propMinMaxMT4
+
+Properties for min/max
+
+Translates into
+
+    #property indicator_minimum 0
+    #property indicator_maximum 1
