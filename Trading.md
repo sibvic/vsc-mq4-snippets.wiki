@@ -17,3 +17,16 @@ Translates into
           continue;
        }
     }
+
+## closedByMT4
+
+Closed by stop loss/take profit condition
+
+Translates into
+
+    if (OrderClosePrice() == OrderStopLoss() || StringFind(OrderComment(), "[sl]", 0) != -1)
+    {
+    }
+    if (OrderClosePrice() == OrderTakeProfit() || StringFind(OrderComment(), "[tp]", 0) != -1)
+    {
+    }
