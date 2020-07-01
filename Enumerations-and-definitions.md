@@ -58,3 +58,11 @@ Translates into
 
     #property indicator_minimum 0
     #property indicator_maximum 1
+
+## periodAsEnumMT4
+
+_Period as ENUM
+
+Translates into
+
+    (ENUM_TIMEFRAMES)_Period
