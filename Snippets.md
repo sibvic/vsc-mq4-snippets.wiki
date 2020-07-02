@@ -171,3 +171,25 @@ Translates into
     {
        return 0;
     }
+
+## stdevMT4
+
+St.dev function.
+
+Translates into
+
+    double StDev(double& data[], int period)
+    {
+       return MathSqrt(Variance(data, period));
+    }
+    double Variance(double& sata[], int period)
+    {
+       double sum = 0;
+       double ssum = 0;
+       for (int i = 0; i < period; i++)
+       {
+          sum += data[i];
+          ssum += MathPow(data[i], 2);
+       }
+       return (ssum * period - sum * sum) / (period * (period - 1));
+    }
