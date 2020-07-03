@@ -178,11 +178,11 @@ St.dev function.
 
 Translates into
 
-    double StDev(double& data[], int period)
+    double StDev(double& data[], int period, int pos)
     {
        return MathSqrt(Variance(data, period));
     }
-    double Variance(double& sata[], int period)
+    double Variance(double& data[], int period, int pos)
     {
        double sum = 0;
        double ssum = 0;
