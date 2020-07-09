@@ -80,6 +80,14 @@ Translates into
     int size = ArraySize(array);
     ArrayResize(array, size + n);
 
+### arrayInitMT4
+
+Initialize an array
+
+Translates into
+
+    ArrayInitialize(array, EMPTY_VALUE);
+
 ## Data
 
 ### iLowest
