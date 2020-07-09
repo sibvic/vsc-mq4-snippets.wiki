@@ -14,3 +14,11 @@ Create timer
 Translates into
 
     EventSetTimer(1);
+
+## killTimerMT4
+
+Kill timer
+
+Translates into
+
+    EventKillTimer();
