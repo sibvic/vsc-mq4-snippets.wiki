@@ -15,3 +15,11 @@ Translates into
 
     int lowestIndex = ArrayMinimum(array, start, count);
     double lowest = array[lowestIndex];
+
+## streamEmptyValueMT4
+
+Set stream's empty value
+
+Translates into 
+
+    SetIndexEmptyValue(index, EMPTY_VALUE);
