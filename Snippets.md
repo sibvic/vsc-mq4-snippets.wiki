@@ -201,3 +201,13 @@ Translates into
        }
        return (ssum * period - sum * sum) / (period * (period - 1));
     }
+
+## OnChartEventMT4
+
+OnChartEvent function.
+
+Translates into
+
+    void OnChartEvent(const int id, const long &lparam, const double &dparam, const string &sparam)
+    {
+    }
