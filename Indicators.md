@@ -144,3 +144,19 @@ Translates into
     input int fast_ema_period = 12; // Fast EMA Period
     input int slow_ema_period = 26; // Slow EMA Period
     input int signal_period = 9; // Signal Period
+
+## bullsPowerMT4
+
+Bulls power indicator
+
+Translates into
+    
+    double value = iBullsPower(_Symbol, _Period, period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, pos);
+
+## bearsPowerMT4
+
+Bears power indicator
+
+Translates into
+
+    double value = iBearsPower(_Symbol, _Period, period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, pos);
