@@ -160,3 +160,11 @@ Bears power indicator
 Translates into
 
     double value = iBearsPower(_Symbol, _Period, period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|, pos);
+
+## demarkerMT4
+
+DeMarker indicator
+
+Translates into
+
+    double demarkerValue = iDeMarker(_Symbol, _Period, demarker_period, pos);
