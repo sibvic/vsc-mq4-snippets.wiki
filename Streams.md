@@ -23,3 +23,16 @@ Set stream's empty value
 Translates into 
 
     SetIndexEmptyValue(index, EMPTY_VALUE);
+
+## normilizeStreamMT4
+
+Nomilize stream in range 0..1
+
+Translates into
+
+    int streamLowestIndex = ArrayMinimum(stream, normalizationPeriod, pos);
+    double streamLowest = stream[streamLowestIndex];
+    int streamHighestIndex = ArrayMaximum(stream, normalizationPeriod, pos);
+    double streamHighest = stream[streamHighestIndex];
+    double streamRange = streamHighest - streamLowest;
+    double streamNormilized = streamRange == 0 ? 0 : (stream[pos] - streamLowest) / streamRange;
