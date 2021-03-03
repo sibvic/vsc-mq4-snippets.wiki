@@ -205,7 +205,7 @@ Translates into
 
     for (int i = ObjectsTotal() - 1; i >= 0; i--)
     {
-       string name = ObjectName();
+       string name = ObjectName(0, i);
        int type = ObjectType(name);
     }
 
