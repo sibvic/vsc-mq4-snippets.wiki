@@ -196,3 +196,15 @@ Get a string property of an object.
 Translates into
 
     int val = ObjectGetDouble(chart_id, object_name, |OBJPROP_PRICE,OBJPROP_LEVELVALUE,OBJPROP_SCALE,OBJPROP_ANGLE,OBJPROP_DEVIATION|, prop_modifier);
+
+## forObjectsMT4
+
+For loop on objects.
+
+Translates into
+
+    for (int i = ObjectsTotal() - 1; i >= 0; i--)
+    {
+       string name = ObjectName();
+       int type = ObjectType(name);
+    }
