@@ -5,3 +5,7 @@ pivothigh from PineScript
 ## pivotlowPine2MT4
 
 pivotlow from PineScript
+
+## iffPine2MT4
+
+iff from PineScript
