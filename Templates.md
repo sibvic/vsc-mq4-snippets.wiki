@@ -1,6 +1,6 @@
 ## General info
 
-Code snippets for [MQL4 Templates project](https://github.com/sibvic/mq4-templates);
+Code snippets for [MQL4 Templates project](https://github.com/sibvic/mq4-templates)
 
 ## templConditionMT4
 
