@@ -22,3 +22,11 @@ Kill timer
 Translates into
 
     EventKillTimer();
+
+## TimeCurrentMT4
+
+Get current time
+
+Translates into
+
+    datetime time = TimeCurrent();
