@@ -168,3 +168,11 @@ DeMarker indicator
 Translates into
 
     double demarkerValue = iDeMarker(_Symbol, _Period, demarker_period, pos);
+
+## fractalsMT4
+
+Fractals indicator
+
+Translates into
+
+    double fractalsValue = iFractals(_Symbol, _Period, |MODE_UPPER,MODE_LOWER|, pos);
